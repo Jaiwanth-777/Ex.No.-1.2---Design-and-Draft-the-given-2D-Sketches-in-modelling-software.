@@ -7,7 +7,7 @@
  1. Autodesk fusion 360
  2. Windows 10
  3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
- 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+ 4. 2.5 Mbps or faster download; 500 Kbps or faster upload .
  
  ## PROCEDURE
  1.	Open new file and then select sketch icon.
@@ -25,6 +25,7 @@
  
  6.	After finishing the sketch use finish sketch option to finalize the sketch.
  ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
+ 
  7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
  
  ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
@@ -36,7 +37,8 @@
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
- 
+<img width="1216" height="864" alt="image" src="https://github.com/user-attachments/assets/362398b5-fc91-43d0-aea3-132a650243cb" />
+
  
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
